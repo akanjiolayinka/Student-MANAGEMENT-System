@@ -102,7 +102,7 @@ By completing this project, I learned:
 * How to structure a C++ application
 * How to use classes with vectors
 * How to implement a simple CRUD system
-* How to organize logic into reusable function
+* How to organize logic into reusable functions
 
 ---
 
